@@ -26,6 +26,8 @@ from gpu_worker.tablebase_prober import TablebaseProber, WdlResult
 from gpu_worker.uci_bridge import AsyncUciBridge, UciBestMove, UciInfo
 from gpu_worker.opening_book import OpeningBook
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("KnightVerse.Worker")
 
 
